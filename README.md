@@ -69,7 +69,7 @@ premier lancement et peut être refusée.
 ## Pour les développeurs
 
 Application en Kotlin et Jetpack Compose, `minSdk` 26 (Android 8). Elle lance le binaire officiel de
-Syncthing (v2.1.7-rc.2, en sous-module) et le pilote par son API REST locale. Le code vient de
+Syncthing (v2.2.0, en sous-module) et le pilote par son API REST locale. Le code vient de
 Syncthing-Fork, dérivé de l'application officielle
 [syncthing-android](https://github.com/syncthing/syncthing-android), aujourd'hui arrêtée.
 
