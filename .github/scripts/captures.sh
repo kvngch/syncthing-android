@@ -93,9 +93,9 @@ PHOTO=.github/scripts/photo-localisee.jpg
 (
   set -e
   mkdir -p hote
-  V=v2.1.7
+  V=v2.2.0
   curl -sSfL -o hote/st.tar.gz "https://github.com/syncthing/syncthing/releases/download/$V/syncthing-linux-amd64-$V.tar.gz"
-  echo "2edc416e7ed136b7c858ed5f3f02a3b8316589605e54c380228ceea7acbf0142  hote/st.tar.gz" | sha256sum -c --quiet
+  echo "7482a95771c7ac7adf1b59dd1c471ca11ab54387c35557a209d09a7b363dcda4  hote/st.tar.gz" | sha256sum -c --quiet
   tar xzf hote/st.tar.gz -C hote --strip-components=1 "syncthing-linux-amd64-$V/syncthing"
   hote/syncthing serve --home=hote/config --no-browser --no-upgrade --no-restart \
     --gui-address=http://127.0.0.1:8390 --gui-apikey=ci > captures/syncthing-hote.txt 2>&1 &
